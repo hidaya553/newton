@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lulika Vicent | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="top-header">
+
+        <nav class="top-nav">
+            <a href="https://wa.me/256753675513">WhatsApp</a>
+            <a href="mailto:lulikavicent192@gmail.com">Email</a>
+            <a href="tel:+256753675513">Phone</a>
+        </nav>
+
+        <button class="contact-btn" onclick="openDialog()">
+            Contact Me
+        </button>
+
+    </header>
+
+    <div class="heading">
+
+        <h1>MY WEBSITE</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+<hr>
+<div class="banner">
+ <img src="images/lulika.jpg" alt="Lulika Vicent"
+        class="profile" >
+<p>My name is Lulika Vicent, a year 3 student at MUBS Nakawa, Kampala.<br> I am passionate about technology, enjoy learning new skills, and aspire to become a skilled IT professional. I am passionate about technology, enjoy learning new skills, and aspire to become a skilled IT professional.
+</p>
+</div> 
+<hr>
+
+ <div>
+
+        <h2 align="center">Education Background</h2>
+
+        <table border="1" align="center" cellpadding="10">
+
+            <thead>
+                <tr>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Award</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Makerere University</td>
+                    <td>2025 - Present</td>
+                    <td>BBA</td>
+                </tr>
+        
+            </tbody>
+
+        </table>
+
+    </div>   
+    
+    <hr>
+
+    <footer>
+
+        <h3>Get In Touch</h3>
+
+        <p>Email: lulikavicent192@gmail.com</p>
+
+        <p>Phone: +256 7537675513</p>
+
+        <p>&copy; 2026 Lulika Vicent. All Rights Reserved.</p>
+
+    </footer>
+
+    <!-- Contact Dialog -->
+    <dialog id="contactDialog">
+
+        <div class="contactSection">
+
+            <h2>Send Me a Message</h2>
+
+            <form>
+
+                <label>Full Name</label><br>
+                <input type="text" placeholder="Enter your name" required>
+
+                <br><br>
+
+                <label>Email Address</label><br>
+                <input type="email" placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label>Your Message</label><br>
+                <textarea placeholder="Write your message here" rows="5" cols="40" required></textarea>
+
+                <br><br>
+
+                <button type="submit">Send Message</button>
+
+                <button type="button" onclick="closeDialog()">
+                    Close
+                </button>
+
+            </form>
+
+        </div>
+
+    </dialog>
+
+    <script>
+        function openDialog() {
+            document.getElementById("contactDialog").showModal();
+        }
+
+        function closeDialog() {
+            document.getElementById("contactDialog").close();
+        }
+    </script>
+
+
+</body>
