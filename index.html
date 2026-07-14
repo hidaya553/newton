@@ -7,60 +7,167 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   
-    <header>
 
-        <div class="name">
-            <h2>Vicent.</h2>
-        </div>
+<header>
+
+    <div class="name">
+        <h2>Vicent.</h2>
+    </div>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav class="nav" id="nav">
 
         <div class="links">
-            <a href="">Whatsapp</a>
-            <a href="">Email</a>
-            <a href="">Twitter</a>
+            <a href="#">Whatsapp</a>
+            <a href="#">Email</a>
+            <a href="#">Twitter</a>
         </div>
 
         <div class="contact">
-            <button commandFor="contactDialog" command="show-modal">Contact Me</button>
-        </div>
-    </header>
-   
-    <section class="banner">
-
-        <div class="bio">
-            <h2>Hi, I'm Vincent, Nice mto meet you.</h2>
-            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eius at dolorum cumque repellat ipsa dolorem numquam, reprehenderit rerum minus ex?</p>
+            <button commandfor="contactDialog" command="show-modal">
+                Contact Me
+            </button>
         </div>
 
-        <div class="image">
-            <img src="nash.jpg" alt="My Image" style="object-fit: cover; width: 300px; height: 300px;">
-        </div>
-        
-    </section>
+    </nav>
 
-    <dialog id="contactDialog">
+</header>
 
-        <div class="contact-heading">
-            <h2>Contact</h2>
+<section class="banner">
 
-           <span onclick="document.getElementById('contactDialog').close()" style="cursor: pointer;">❎</span>
-        </div>
-        
+    <div class="bio">
+        <h1>Hi, I'm Vicent 👋</h1>
 
-        <form action="">
+        <p>
+            I am a passionate web developer who enjoys building
+            clean, responsive and user-friendly websites using
+            HTML and CSS. I love learning new technologies and
+            solving real-world problems through code.
+        </p>
+    </div>
 
-            <label for="name">Name</label><br>
-            <input type="text" placeholder="Your name here...."><br><br>
+    <div class="image">
+        <img src="vincent-01.jpeg" alt="Vicent">
+    </div>
 
-            <label for="email">Email</label><br>
-            <input type="text" placeholder="Your Email..."><br><br>
+</section>
 
-            <label for="message">Message</label><br>
-            <input type="text" placeholder="Your message"><br><br>
+<section class="section">
 
-            <button type="button">Send</button><br>
-        </form>
-    </dialog>
+    <h2>Skills</h2>
 
+    <div class="flex-container">
+
+        <div class="card">HTML5</div>
+        <div class="card">CSS3</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Responsive Design</div>
+        <div class="card">Git & GitHub</div>
+        <div class="card">Problem Solving</div>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>Technologies</h2>
+
+    <div class="flex-container">
+
+        <div class="card">Visual Studio Code</div>
+        <div class="card">Git</div>
+        <div class="card">GitHub</div>
+        <div class="card">Figma</div>
+        <div class="card">Chrome DevTools</div>
+        <div class="card">Canva</div>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>Education</h2>
+
+    <div class="education">
+
+        <h3>Bachelor in Information Technology</h3>
+
+        <p>
+            Islamic University in Uganda (IUIU)
+        </p>
+
+        <small>2024 - Present</small>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>Vicent.</h3>
+
+    <p>
+        Building modern and responsive websites.
+    </p>
+
+    <p>
+        © 2026 Lulika Vicent. All Rights Reserved.
+    </p>
+
+</footer>
+
+<dialog id="contactDialog">
+
+    <div class="contact-heading">
+
+        <h2>Contact Me</h2>
+
+        <span onclick="document.getElementById('contactDialog').close()">
+            ✖
+        </span>
+
+    </div>
+
+    <form>
+
+        <label>Name</label>
+
+        <input type="text" placeholder="Your name">
+
+        <label>Email</label>
+
+        <input type="email" placeholder="Your email">
+
+        <label>Message</label>
+
+        <textarea rows="5" placeholder="Your message"></textarea>
+
+        <button type="button">Send Message</button>
+
+    </form>
+
+</dialog>
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const nav = document.getElementById("nav");
+
+menuBtn.addEventListener("click", () => {
+
+    nav.classList.toggle("active");
+
+    menuBtn.textContent =
+    nav.classList.contains("active")
+    ? "✖"
+    : "☰";
+
+});
+
+</script>
 
 </body>
+</html>
